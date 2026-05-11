@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Certifications | Manya B</title>
+  <meta name="description" content="Professional certifications achieved by Manya B.">
+  <link rel="stylesheet" href="css/styles.css">
+  <style>
+    .cert-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 2.5rem;
+    }
+    .cert-card {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      padding: 3rem 2rem;
+    }
+    .cert-icon {
+      width: 80px;
+      height: 80px;
+      background: rgba(16, 185, 129, 0.1);
+      color: var(--primary-color);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 1.5rem;
+      border: 1px solid var(--primary-color);
+      box-shadow: 0 0 20px var(--primary-glow);
+    }
+    .cert-icon svg {
+      width: 40px;
+      height: 40px;
+    }
+    .cert-card h3 {
+      font-size: 1.4rem;
+      color: var(--text-main);
+      margin-bottom: 0.5rem;
+    }
+    .cert-card h4 {
+      font-size: 1rem;
+      color: var(--text-muted);
+      margin-bottom: 1.5rem;
+      font-weight: 400;
+    }
+    .cert-actions {
+      margin-top: auto;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">Manya<span>.</span></div>
+    <div class="menu-toggle">
+      <span></span><span></span><span></span>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="education.html">Education</a></li>
+        <li><a href="certification.html" class="active">Certifications</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hidden">
+      <h2 class="section-title">My <span>Certifications</span></h2>
+      <p style="text-align: center; color: var(--text-muted); margin-bottom: 3rem; max-width: 600px; margin-left: auto; margin-right: auto;">
+        A showcase of my professional development and continuous learning achievements.
+      </p>
+      
+      <div class="cert-grid">
+        
+        <!-- Cert 1 -->
+        <div class="card cert-card hidden">
+          <div class="cert-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="7"></circle><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline></svg>
+          </div>
+          <h3>Full Stack Web Development</h3>
+          <h4>Issued by: Tech Academy</h4>
+          <div class="cert-actions">
+            <a href="#" class="btn btn-outline" onclick="alert('Certificate will be added soon!')">View Certificate</a>
+          </div>
+        </div>
+
+        <!-- Cert 2 -->
+        <div class="card cert-card hidden">
+          <div class="cert-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="7"></circle><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline></svg>
+          </div>
+          <h3>Advanced UI/UX Design</h3>
+          <h4>Issued by: Design Institute</h4>
+          <div class="cert-actions">
+            <a href="#" class="btn btn-outline" onclick="alert('Certificate will be added soon!')">View Certificate</a>
+          </div>
+        </div>
+
+        <!-- Cert 3 -->
+        <div class="card cert-card hidden">
+          <div class="cert-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="7"></circle><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline></svg>
+          </div>
+          <h3>Cloud Computing Basics</h3>
+          <h4>Issued by: Cloud Provider</h4>
+          <div class="cert-actions">
+            <a href="#" class="btn btn-outline" onclick="alert('Certificate will be added soon!')">View Certificate</a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
